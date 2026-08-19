@@ -1,0 +1,31 @@
+feedback_id,feedback_text,customer_type,date
+FB001,"The dashboard takes too long to load when I open it in the morning.",Small business,2026-06-03
+FB002,"I like the reporting view, but I cannot find a way to export a chart as an image.",Mid-market,2026-06-04
+FB003,"The mobile layout cuts off the save button on my phone.",Individual,2026-06-05
+FB004,"Setting up my first project was straightforward and the guided tips were helpful.",Small business,2026-06-06
+FB005,"Notifications arrive hours after a teammate comments on a task.",Mid-market,2026-06-08
+FB006,"Please add the ability to assign one task to more than one person.",Small business,2026-06-09
+FB007,"The search results do not include archived projects even when I select all projects.",Enterprise,2026-06-10
+FB008,"I was charged twice for the monthly plan and need an easier way to contact support.",Individual,2026-06-11
+FB009,"The new calendar view makes it much easier to plan our weekly work.",Mid-market,2026-06-12
+FB010,"Uploading a spreadsheet with more than 500 rows fails without an explanation.",Enterprise,2026-06-13
+FB011,"It would be useful to receive a weekly summary of overdue tasks by email.",Small business,2026-06-15
+FB012,"The filter selection resets whenever I switch between dashboard tabs.",Mid-market,2026-06-16
+FB013,"I cannot tell which permissions are included in the viewer role.",Enterprise,2026-06-17
+FB014,"The help articles answered my question quickly. Great experience.",Individual,2026-06-18
+FB015,"The app freezes for a few seconds after I move tasks between columns.",Small business,2026-06-19
+FB016,"Please support dark mode for people who work late.",Individual,2026-06-21
+FB017,"Inviting new teammates is confusing because the invitation status is unclear.",Mid-market,2026-06-22
+FB018,"The integration with our calendar stopped syncing after last week's update.",Enterprise,2026-06-23
+FB019,"I appreciate that the project templates save time for repeatable work.",Small business,2026-06-24
+FB020,"There is no warning before a project is permanently deleted.",Mid-market,2026-06-25
+FB021,"The date picker is difficult to use with a keyboard.",Individual,2026-06-26
+FB022,"Our team needs a way to create custom fields for regional tracking.",Enterprise,2026-06-28
+FB023,"The billing page does not show a clear breakdown of extra user charges.",Small business,2026-06-29
+FB024,"Tasks sometimes disappear from my personal list until I refresh the page.",Mid-market,2026-06-30
+FB025,"The product is intuitive overall, and our team adopted it faster than expected.",Enterprise,2026-07-01
+FB026,"Please allow us to duplicate an entire project including its task dependencies.",Small business,2026-07-02
+FB027,"The page reader does not announce the status change after I complete a task.",Individual,2026-07-03
+FB028,"It is hard to compare team workload across projects in the current reports.",Mid-market,2026-07-05
+FB029,"Two-factor authentication setup loops back to the sign-in page.",Enterprise,2026-07-06
+FB030,"I would recommend the product, but the pricing options are difficult to understand.",Small business,2026-07-07
